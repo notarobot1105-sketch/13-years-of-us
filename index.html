@@ -1,0 +1,1119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>13 Years of Us ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500&family=Kalam:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: #fff8f3;
+    color: #76545a;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+}
+
+button { font-family: 'Poppins', sans-serif; cursor: pointer; }
+
+.page {
+    min-height: 100vh;
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hidden { display: none !important; }
+
+.small-text {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #b17d86;
+}
+
+.main-heading {
+    font-size: clamp(38px, 7vw, 65px);
+    line-height: 1.1;
+    color: #9b6571;
+    margin: 18px 0;
+}
+
+.description {
+    max-width: 570px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 2;
+    color: #866b6b;
+}
+
+.primary-btn {
+    border: none;
+    background: #b77d88;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    margin-top: 30px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #98616d;
+    transform: translateY(-3px);
+}
+
+/* PASSWORD PAGE */
+
+#passwordPage {
+    background: linear-gradient(135deg, #fff7f1, #f9e6e5);
+}
+
+.password-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px 25px;
+    background: rgba(255,255,255,0.65);
+    border: 1px solid #f1d8d7;
+    border-radius: 220px 220px 25px 25px;
+    box-shadow: 0 15px 40px rgba(153,102,110,0.10);
+}
+
+.bouquet {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 7px solid white;
+    box-shadow: 0 8px 25px rgba(130,80,90,0.15);
+    margin-bottom: 18px;
+}
+
+.bouquet-caption {
+    font-size: 11px;
+    color: #b17d86;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.password-card h1 {
+    font-size: 38px;
+    line-height: 1.1;
+    color: #9b6571;
+    margin-bottom: 15px;
+}
+
+.password-card p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #886e70;
+}
+
+.password-input {
+    display: block;
+    width: 80%;
+    margin: 23px auto 0;
+    padding: 13px;
+    border: 1px solid #e9c9ca;
+    background: #fffaf7;
+    border-radius: 25px;
+    text-align: center;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    color: #76545a;
+    letter-spacing: 4px;
+}
+
+.error {
+    color: #b35e6d;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* WELCOME */
+
+#welcomePage {
+    background: radial-gradient(circle at top left, #f9e7e4, transparent 40%), #fffaf6;
+}
+
+.welcome-content { max-width: 750px; }
+.welcome-content .description { margin-top: 20px; }
+
+/* GALLERY */
+
+#galleryPage {
+    background: #fdf1ed;
+    flex-direction: column;
+}
+
+.section-heading {
+    font-size: clamp(38px, 6vw, 55px);
+    color: #9b6571;
+    margin: 15px 0;
+}
+
+.gallery-description {
+    font-size: 13px;
+    color: #997b7b;
+    margin-bottom: 45px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 180px));
+    gap: 30px;
+    justify-content: center;
+    width: 100%;
+    max-width: 750px;
+}
+
+.photo-card {
+    background: white;
+    padding: 10px 10px 22px;
+    box-shadow: 0 8px 20px rgba(120,75,80,0.12);
+    transform: rotate(-2deg);
+    transition: 0.3s;
+    cursor: pointer;
+    position: relative;
+}
+
+.photo-card:nth-child(even) { transform: rotate(2deg); }
+
+.photo-card:hover {
+    transform: rotate(0deg) translateY(-7px) scale(1.03);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-caption {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    color: #9b6571;
+    margin-top: 13px;
+}
+
+.gallery-note {
+    margin-top: 35px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    font-style: italic;
+    color: #a87981;
+}
+
+.click-hint {
+    font-size: 11px;
+    color: #ad8588;
+    margin-top: 10px;
+}
+
+/* PHOTO POPUP */
+
+.photo-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(48,32,37,0.88);
+    z-index: 1000;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.photo-modal.active { display: flex; }
+
+.modal-content {
+    position: relative;
+    max-width: 85vw;
+    max-height: 85vh;
+    text-align: center;
+}
+
+.modal-content img {
+    max-width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    border: 10px solid #fffaf4;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+}
+
+.modal-caption {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    color: white;
+    margin-top: 12px;
+}
+
+.modal-close {
+    position: absolute;
+    top: -42px;
+    right: -35px;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 35px;
+}
+
+.modal-arrow {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1px solid rgba(255,255,255,0.5);
+    background: rgba(255,255,255,0.15);
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.modal-prev { left: 25px; }
+.modal-next { right: 25px; }
+
+/* DIARY LETTER */
+
+#letterPage {
+    background: linear-gradient(135deg, #f8e9e5, #fff7f1);
+    flex-direction: column;
+    padding: 65px 18px;
+}
+
+.diary-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(35px, 6vw, 52px);
+    color: #98616d;
+    margin-bottom: 10px;
+}
+
+.diary-subtitle {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #b17d86;
+    margin-bottom: 40px;
+}
+
+.diary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 950px;
+    background: #e8d1c3;
+    padding: 14px;
+    border-radius: 5px;
+    box-shadow: 0 20px 55px rgba(105,68,67,0.2);
+    position: relative;
+}
+
+.diary::after {
+    content: "";
+    position: absolute;
+    top: 14px;
+    bottom: 14px;
+    left: 50%;
+    width: 14px;
+    transform: translateX(-50%);
+    background: linear-gradient(to right, rgba(105,70,65,0.12), rgba(255,255,255,0.5), rgba(105,70,65,0.12));
+    z-index: 2;
+}
+
+.diary-page {
+    background: #fffaf0;
+    min-height: 570px;
+    padding: 38px 32px;
+    position: relative;
+    background-image: repeating-linear-gradient(
+        transparent,
+        transparent 31px,
+        rgba(201,165,150,0.18) 32px
+    );
+}
+
+.diary-left {
+    border-radius: 4px 0 0 4px;
+}
+
+.diary-right {
+    border-radius: 0 4px 4px 0;
+    text-align: left;
+}
+
+.diary-date {
+    font-family: 'Kalam', cursive;
+    color: #b58a82;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.diary-photo-frame {
+    background: white;
+    padding: 12px 12px 30px;
+    box-shadow: 0 7px 18px rgba(100,70,65,0.16);
+    transform: rotate(-3deg);
+    max-width: 310px;
+    margin: 10px auto 28px;
+    position: relative;
+}
+
+.diary-photo-frame::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 38%;
+    width: 75px;
+    height: 22px;
+    background: rgba(224,174,169,0.7);
+    transform: rotate(-5deg);
+}
+
+.diary-photo-frame img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.diary-photo-caption {
+    font-family: 'Kalam', cursive;
+    color: #a36d79;
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+.little-note {
+    font-family: 'Kalam', cursive;
+    color: #a7797b;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.sticker {
+    position: absolute;
+    font-size: 27px;
+    color: #c98e96;
+}
+
+.sticker-one { top: 22px; right: 25px; }
+.sticker-two { bottom: 25px; left: 25px; }
+
+.diary-right h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    color: #98616d;
+    margin-bottom: 22px;
+}
+
+.letter-text {
+    font-family: 'Kalam', cursive;
+    font-size: 16px;
+    line-height: 2;
+    color: #795e61;
+}
+
+.letter-text p { margin-bottom: 15px; }
+
+.signature {
+    text-align: right;
+    font-family: 'Kalam', cursive;
+    font-size: 20px;
+    color: #a36d79;
+    margin-top: 25px;
+}
+
+.diary-bottom {
+    font-family: 'Kalam', cursive;
+    color: #b17d86;
+    font-size: 14px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+/* ENDING PAGE */
+
+#endingPage {
+    background: linear-gradient(140deg, #fff7f1, #f7e4e3);
+}
+
+.ending-content { max-width: 700px; }
+
+.ending-heart {
+    font-size: 45px;
+    color: #bd8590;
+    margin-bottom: 20px;
+}
+
+.ending-content h1 {
+    font-size: clamp(42px, 7vw, 65px);
+    color: #98616d;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.ending-content p {
+    font-size: 14px;
+    line-height: 2.2;
+    color: #866b6b;
+    margin: 12px 0;
+}
+
+.forever {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 29px !important;
+    font-style: italic;
+    color: #a36d79 !important;
+    margin-top: 35px !important;
+}
+
+/* BACKGROUND MUSIC PLAYER */
+
+.music-player {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background: rgba(255,250,247,0.96);
+    border: 1px solid #e9c9ca;
+    border-radius: 35px;
+    box-shadow: 0 7px 24px rgba(120,75,80,0.16);
+    color: #98616d;
+    font-size: 11px;
+}
+
+.music-toggle {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: #b77d88;
+    color: white;
+    font-size: 17px;
+    display: grid;
+    place-items: center;
+    transition: 0.2s;
+}
+
+.music-toggle:hover {
+    background: #98616d;
+    transform: scale(1.06);
+}
+
+.music-label {
+    line-height: 1.5;
+    padding-right: 3px;
+    white-space: nowrap;
+}
+
+.music-label span {
+    display: block;
+    color: #b17d86;
+    font-size: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 145px));
+        gap: 25px;
+    }
+
+    .photo-card img { height: 145px; }
+
+    .diary {
+        grid-template-columns: 1fr;
+        gap: 0;
+        padding: 10px;
+    }
+
+    .diary::after { display: none; }
+
+    .diary-page {
+        min-height: auto;
+        padding: 35px 22px;
+    }
+
+    .diary-left {
+        border-radius: 4px 4px 0 0;
+        border-bottom: 2px dashed #e2c6ba;
+    }
+
+    .diary-right {
+        border-radius: 0 0 4px 4px;
+    }
+
+    .diary-photo-frame img { height: 260px; }
+
+    .modal-content { max-width: 90vw; }
+
+    .modal-close { right: -10px; }
+
+    .modal-prev { left: 8px; }
+    .modal-next { right: 8px; }
+
+    .modal-arrow {
+        width: 38px;
+        height: 38px;
+    }
+
+    .music-player {
+        right: 12px;
+        bottom: 12px;
+        padding: 8px 11px;
+    }
+
+    .music-toggle {
+        width: 35px;
+        height: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="music/super-trouper.mp3" type="audio/mpeg">
+    Your browser does not support audio playback.
+</audio>
+
+<div class="music-player">
+    <button
+        class="music-toggle"
+        id="musicToggle"
+        onclick="toggleMusic()"
+        aria-label="Play music"
+        title="Play or pause music">
+        ▶
+    </button>
+
+    <div class="music-label">
+        Super Trouper ♡
+        <span id="musicStatus">Tap to play</span>
+    </div>
+</div>
+
+
+<!-- PASSWORD PAGE -->
+
+<section class="page" id="passwordPage">
+    <div class="password-card">
+
+        <img src="photos/bouquet.jpeg"
+             alt="A little bouquet"
+             class="bouquet">
+
+        <div class="bouquet-caption">
+            A little gift, just for you ♡
+        </div>
+
+        <h1>A little bouquet for my favourite human</h1>
+
+        <p>
+            A little reminder that no matter how far you go,
+            someone back home loves you and is always cheering for you.
+        </p>
+
+        <input type="password"
+               id="passwordInput"
+               class="password-input"
+               placeholder="Enter password">
+
+        <button class="primary-btn" onclick="checkPassword()">
+            Open your surprise ♡
+        </button>
+
+        <div id="errorMessage" class="error"></div>
+    </div>
+</section>
+
+
+<!-- WELCOME PAGE -->
+
+<section class="page hidden" id="welcomePage">
+    <div class="welcome-content">
+
+        <div class="small-text">A little something for you</div>
+
+        <h1 class="main-heading">
+            13 Years of Us,<br>Forever to Go.
+        </h1>
+
+        <p class="description">
+            To my favourite human, my partner in crime,
+            my unofficial therapist and my forever friend.
+        </p>
+
+        <button class="primary-btn" onclick="showPage('galleryPage')">
+            Let's look back ♡
+        </button>
+
+    </div>
+</section>
+
+
+<!-- PHOTO GALLERY -->
+
+<section class="page hidden" id="galleryPage">
+
+    <div class="small-text">A little trip down memory lane</div>
+
+    <h2 class="section-heading">Little moments, big memories</h2>
+
+    <p class="gallery-description">
+        Five little pieces of our beautiful 13-year story ♡
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo-card" onclick="openPhoto(0)">
+            <img src="photos/photo1.jpeg" alt="Memory 1">
+            <div class="photo-caption">Happy Uss! ♡</div>
+        </div>
+
+        <div class="photo-card" onclick="openPhoto(1)">
+            <img src="photos/photo2.jpeg" alt="Memory 2">
+            <div class="photo-caption">Always Uss 🥹</div>
+        </div>
+
+        <div class="photo-card" onclick="openPhoto(2)">
+            <img src="photos/photo3.jpeg" alt="Memory 3">
+            <div class="photo-caption">OMG She's prettiest🫶🏻    </div>
+        </div>
+
+        <div class="photo-card" onclick="openPhoto(3)">
+            <img src="photos/photo4.jpeg" alt="Memory 4">
+            <div class="photo-caption">Favourite memories</div>
+        </div>
+
+        <div class="photo-card" onclick="openPhoto(4)">
+            <img src="photos/photo5.jpeg" alt="Memory 5">
+            <div class="photo-caption">You & Me ♡</div>
+        </div>
+
+    </div>
+
+    <div class="gallery-note">Some memories never get old.</div>
+
+    <div class="click-hint">Tap any picture to see it bigger ♡</div>
+
+    <button class="primary-btn" onclick="showPage('letterPage')">
+        A letter for you ♡
+    </button>
+
+</section>
+
+
+<!-- PHOTO POPUP -->
+
+<div class="photo-modal" id="photoModal" onclick="closeOutside(event)">
+
+    <button class="modal-close" onclick="closePhoto()">×</button>
+
+    <button class="modal-arrow modal-prev"
+            onclick="changePhoto(-1, event)">‹</button>
+
+    <div class="modal-content">
+        <img id="modalImage" src="" alt="Memory">
+        <div class="modal-caption" id="modalCaption"></div>
+    </div>
+
+    <button class="modal-arrow modal-next"
+            onclick="changePhoto(1, event)">›</button>
+
+</div>
+
+
+<!-- DIARY LETTER PAGE -->
+
+<section class="page hidden" id="letterPage">
+
+    <div style="width:100%; max-width:1000px;">
+
+        <div class="small-text">A page from my heart</div>
+
+        <h1 class="diary-heading">A little letter for you ♡</h1>
+
+        <p class="diary-subtitle">
+            OUR STORY • OUR MEMORIES • FOREVER
+        </p>
+
+        <div class="diary">
+
+            <!-- LEFT DIARY PAGE -->
+
+            <div class="diary-page diary-left">
+
+                <div class="diary-date">
+                    Our little memory book ✿
+                </div>
+
+                <span class="sticker sticker-one">♡</span>
+
+                <div class="diary-photo-frame">
+                    <img src="photos/photo1.jpeg"
+                         alt="Our friendship memory">
+
+                    <div class="diary-photo-caption">
+                        My favourite person, always.
+                    </div>
+                </div>
+
+                <div class="little-note">
+                    13 years of laughter,<br>
+                    secrets, silly fights,<br>
+                    endless memories<br>
+                    and a friendship<br>
+                    I'll choose in every lifetime.
+                </div>
+
+                <span class="sticker sticker-two">✿</span>
+
+            </div>
+
+
+            <!-- RIGHT DIARY PAGE -->
+
+            <div class="diary-page diary-right">
+
+                <div class="diary-date">
+                    A note I'll always mean ♡
+                </div>
+
+                <h2>Dear best friend,</h2>
+
+                <div class="letter-text">
+
+                    <p>
+                        Thirteen years. Just think about that for a moment.
+                        We've grown up together, made countless memories,
+                        laughed over the smallest things and been part of
+                        so many chapters of each other's lives.
+                    </p>
+
+                    <p>
+                        Now you're about to begin a completely new chapter
+                        somewhere long way from here. I know you'll do amazing things,
+                        meet wonderful people and chase all the dreams
+                        you've been working towards.
+                    </p>
+
+                    <p>
+                        Things might change, our routines might change,
+                        and we might not be able to meet whenever we want.
+                        But distance can never change the memories we've
+                        made, I am gonna miss everything your lame jokes,
+                        the way you make me laugh and how we always end up 
+                        laughing at silly jokes.
+                    </p>
+
+                    <p>
+                        I'm so proud of you. Go explore, grow, learn and
+                        enjoy every little moment. And whenever you miss
+                        home, remember that you have someone here who
+                        will always be cheering for you.
+                    </p>
+
+                    <p>
+                        Here's to all the memories behind us and all the
+                        beautiful ones waiting ahead.
+                    </p>
+
+                    <p>Love you always. ♡</p>
+
+                </div>
+
+                <div class="signature">
+                    Your forever friend ♡
+                </div>
+
+                <div class="diary-bottom">
+                    No distance can erase our story. ✿
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="primary-btn" onclick="showPage('endingPage')">
+            One last thing ♡
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL ENDING PAGE -->
+
+<section class="page hidden" id="endingPage">
+
+    <div class="ending-content">
+
+        <div class="ending-heart">♡</div>
+
+        <h1>No matter where life takes you...</h1>
+
+        <p>You'll always have a home in my heart. ♡</p>
+
+        <p>
+            13 years of friendship, countless memories
+            and a lifetime of stories still waiting to be made.
+        </p>
+
+        <p>
+            Go chase your dreams, explore the world and become
+            everything you've ever imagined.
+        </p>
+
+        <p>I'll always be cheering for you from here.</p>
+
+        <p class="forever">
+            This isn't goodbye.<br>
+            It's just a see you soon. ♡
+        </p>
+
+        <div class="small-text" style="margin-top:40px;">
+            13 years down. Forever to go.
+        </div>
+
+    </div>
+
+</section>
+
+
+<script>
+
+/* BACKGROUND MUSIC CONTROLS */
+
+const backgroundMusic = document.getElementById("backgroundMusic");
+const musicToggle = document.getElementById("musicToggle");
+const musicStatus = document.getElementById("musicStatus");
+
+function updateMusicButton(isPlaying) {
+
+    musicToggle.textContent = isPlaying ? "Ⅱ" : "▶";
+
+    musicToggle.setAttribute(
+        "aria-label",
+        isPlaying ? "Pause music" : "Play music"
+    );
+
+    musicStatus.textContent = isPlaying ? "Now playing" : "Paused";
+}
+
+function playBackgroundMusic() {
+
+    backgroundMusic.play()
+        .then(function() {
+            updateMusicButton(true);
+        })
+        .catch(function() {
+            updateMusicButton(false);
+            musicStatus.textContent = "Tap play to listen";
+        });
+}
+
+function toggleMusic() {
+
+    if (backgroundMusic.paused) {
+        playBackgroundMusic();
+    } else {
+        backgroundMusic.pause();
+        updateMusicButton(false);
+    }
+}
+
+
+/* PASSWORD */
+
+function checkPassword() {
+
+    const enteredPassword =
+        document.getElementById("passwordInput").value;
+
+    if (enteredPassword === "0211") {
+
+        showPage("welcomePage");
+
+        // Start music after the password button is clicked
+        playBackgroundMusic();
+
+    } else {
+
+        document.getElementById("errorMessage").innerText =
+            "Oops! That's not the right password. Try again ♡";
+
+    }
+}
+
+
+/* PAGE NAVIGATION */
+
+function showPage(pageId) {
+
+    document.querySelectorAll(".page").forEach(function(page) {
+        page.classList.add("hidden");
+    });
+
+    document.getElementById(pageId).classList.remove("hidden");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+
+/* PHOTO POPUP */
+
+const photos = [
+    {
+        src: "photos/photo1.jpeg",
+        caption: "The beginning ♡"
+    },
+    {
+        src: "photos/photo2.jpeg",
+        caption: "Our silly moments"
+    },
+    {
+        src: "photos/photo3.jpeg",
+        caption: "Endless laughter"
+    },
+    {
+        src: "photos/photo4.jpeg",
+        caption: "Favourite memories"
+    },
+    {
+        src: "photos/photo5.jpeg",
+        caption: "Always us ♡"
+    }
+];
+
+let currentPhoto = 0;
+
+function openPhoto(index) {
+
+    currentPhoto = index;
+
+    updateModal();
+
+    document.getElementById("photoModal").classList.add("active");
+
+    document.body.style.overflow = "hidden";
+
+}
+
+function updateModal() {
+
+    document.getElementById("modalImage").src =
+        photos[currentPhoto].src;
+
+    document.getElementById("modalCaption").innerText =
+        photos[currentPhoto].caption;
+
+}
+
+function closePhoto() {
+
+    document.getElementById("photoModal").classList.remove("active");
+
+    document.body.style.overflow = "";
+
+}
+
+function closeOutside(event) {
+
+    if (event.target.id === "photoModal") {
+        closePhoto();
+    }
+
+}
+
+function changePhoto(direction, event) {
+
+    event.stopPropagation();
+
+    currentPhoto += direction;
+
+    if (currentPhoto < 0) {
+        currentPhoto = photos.length - 1;
+    }
+
+    if (currentPhoto >= photos.length) {
+        currentPhoto = 0;
+    }
+
+    updateModal();
+
+}
+
+
+/* KEYBOARD CONTROLS */
+
+document.addEventListener("keydown", function(event) {
+
+    const modal = document.getElementById("photoModal");
+
+    if (!modal.classList.contains("active")) return;
+
+    if (event.key === "Escape") {
+        closePhoto();
+    }
+
+    if (event.key === "ArrowRight") {
+        currentPhoto = (currentPhoto + 1) % photos.length;
+        updateModal();
+    }
+
+    if (event.key === "ArrowLeft") {
+        currentPhoto = (currentPhoto - 1 + photos.length) % photos.length;
+        updateModal();
+    }
+
+});
+
+
+/* ENTER KEY FOR PASSWORD */
+
+document.getElementById("passwordInput")
+.addEventListener("keydown", function(event) {
+
+    if (event.key === "Enter") {
+        checkPassword();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
